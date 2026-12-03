@@ -122,6 +122,7 @@ a {
 
 section {
   position: relative;
+  scroll-margin-top: 100px;
 }
 
 .eyebrow {
@@ -144,6 +145,7 @@ h1, h2, h3, h4 {
   line-height: 1.15;
   letter-spacing: -0.01em;
   margin: 0;
+  overflow-wrap: break-word;
 }
 
 p {
@@ -959,8 +961,13 @@ p {
 
 /* Footer */
 .site-footer {
-  border-top: 1px solid var(--color-border);
-  padding: 56px 0 32px;
+  background: #10131c;
+  color: rgba(255, 255, 255, 0.72);
+  padding: 64px 0 32px;
+}
+
+.site-footer .logo {
+  color: #fff;
 }
 
 .footer-top {
@@ -975,6 +982,7 @@ p {
   max-width: 280px;
   font-size: 14px;
   margin-top: 14px;
+  color: rgba(255, 255, 255, 0.55);
 }
 
 .footer-links {
@@ -987,30 +995,40 @@ p {
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--color-text-subtle);
+  color: rgba(255, 255, 255, 0.4);
   margin-bottom: 16px;
 }
 
 .footer-col a {
   display: block;
   font-size: 14.5px;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.72);
   margin-bottom: 12px;
 }
 
 .footer-col a:hover {
-  color: var(--color-accent-dark);
+  color: #fff;
 }
 
 .footer-bottom {
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
   padding-top: 24px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
   font-size: 13px;
-  color: var(--color-text-subtle);
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.social-row a {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.social-row a:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.4);
 }
 
 /* Product demo animation */
@@ -1231,7 +1249,7 @@ p {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1140px) {
   .nav-pill {
     padding: 0 6px 0 16px;
   }
