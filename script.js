@@ -1,3 +1,16 @@
+// Smooth scroll only for in-page anchor link clicks, not for wheel/trackpad scrolling
+document.querySelectorAll('a[href*="#"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    const url = new URL(link.href, window.location.href);
+    if (url.pathname !== window.location.pathname || !url.hash) return;
+    const target = document.querySelector(url.hash);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
 // Floating pill nav: shrink + blur once the page has scrolled
 const siteHeader = document.getElementById('site-header');
 
