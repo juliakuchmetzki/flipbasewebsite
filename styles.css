@@ -789,6 +789,13 @@ p {
   flex-shrink: 0;
   font-weight: 700;
   font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.platform-logo {
+  height: 20px;
+  width: auto;
 }
 
 .platform-bar-track {
