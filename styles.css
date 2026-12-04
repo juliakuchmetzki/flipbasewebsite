@@ -54,7 +54,6 @@ body::before {
   height: 120%;
   z-index: -1;
   pointer-events: none;
-  will-change: transform;
   background:
     radial-gradient(640px 420px at 10% 4%, rgba(59, 76, 246, 0.10), transparent 60%),
     radial-gradient(560px 380px at 92% 14%, rgba(59, 76, 246, 0.08), transparent 60%),
@@ -64,19 +63,6 @@ body::before {
     radial-gradient(600px 400px at 90% 92%, rgba(59, 76, 246, 0.09), transparent 60%),
     radial-gradient(700px 500px at 50% 100%, rgba(59, 76, 246, 0.06), transparent 60%);
   background-color: var(--color-bg);
-  animation: bg-drift 26s ease-in-out infinite alternate;
-}
-
-@keyframes bg-drift {
-  0%   { transform: translate(0, 0) scale(1); }
-  50%  { transform: translate(-1.5%, 1%) scale(1.04); }
-  100% { transform: translate(1%, -1.5%) scale(1.02); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  body::before {
-    animation: none;
-  }
 }
 
 .accent-script {
