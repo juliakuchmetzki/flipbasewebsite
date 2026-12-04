@@ -31,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -48,10 +49,10 @@ body {
 body::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
   z-index: -1;
   pointer-events: none;
   background:
@@ -63,6 +64,19 @@ body::before {
     radial-gradient(600px 400px at 90% 92%, rgba(59, 76, 246, 0.09), transparent 60%),
     radial-gradient(700px 500px at 50% 100%, rgba(59, 76, 246, 0.06), transparent 60%);
   background-color: var(--color-bg);
+  animation: bg-drift 26s ease-in-out infinite alternate;
+}
+
+@keyframes bg-drift {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(-1.5%, 1%) scale(1.04); }
+  100% { transform: translate(1%, -1.5%) scale(1.02); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
 }
 
 .accent-script {
@@ -429,6 +443,30 @@ p {
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
   animation: float-in 0.8s ease both;
+}
+
+.marketplace-float {
+  display: inline-flex;
+  animation: badge-bob 3.8s ease-in-out infinite;
+}
+
+.marketplace-float:nth-child(2) {
+  animation-duration: 4.4s;
+}
+
+.marketplace-float:nth-child(3) {
+  animation-duration: 3.4s;
+}
+
+@keyframes badge-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marketplace-float {
+    animation: none;
+  }
 }
 
 .marketplace-logo {

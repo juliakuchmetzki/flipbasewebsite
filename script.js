@@ -62,3 +62,53 @@ if ('IntersectionObserver' in window) {
 } else {
   platformRows.forEach((row) => row.classList.add('is-visible'));
 }
+
+// KPI count-up animation
+function formatDE(value, decimals) {
+  return value.toLocaleString('de-DE', {
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
+  });
+}
+
+function animateCount(el) {
+  const target = parseFloat(el.dataset.countTo);
+  const decimals = parseInt(el.dataset.decimals || '0', 10);
+  const suffix = el.dataset.suffix || '';
+  const duration = 1400;
+  const start = performance.now();
+
+  function tick(now) {
+    const progress = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const current = target * eased;
+    el.textContent = formatDE(current, decimals) + suffix;
+    if (progress < 1) {
+      requestAnimationFrame(tick);
+    } else {
+      el.textContent = formatDE(target, decimals) + suffix;
+    }
+  }
+  requestAnimationFrame(tick);
+}
+
+const kpiGroup = document.querySelector('.dashboard-kpis');
+
+if (kpiGroup) {
+  if ('IntersectionObserver' in window) {
+    const kpiObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.querySelectorAll('[data-count-to]').forEach(animateCount);
+            kpiObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+    kpiObserver.observe(kpiGroup);
+  } else {
+    kpiGroup.querySelectorAll('[data-count-to]').forEach(animateCount);
+  }
+}
