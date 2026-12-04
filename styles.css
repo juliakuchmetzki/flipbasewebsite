@@ -273,9 +273,7 @@ p {
   margin: 0 auto;
   height: 60px;
   padding: 0 10px 0 22px;
-  background: rgba(251, 252, 255, 0.78);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(251, 252, 255, 0.96);
   border-color: var(--color-border);
   box-shadow: var(--shadow-md);
 }
