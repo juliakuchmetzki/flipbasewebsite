@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt & Demo: FlipBase</title>
+<meta name="description" content="Kontaktiere FlipBase für eine Demo oder Fragen zur Warenwirtschaft für Reseller.">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="icon" href="assets/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=1">
+<link rel="stylesheet" href="styles.css?v=8">
+<style>
+  .contact-wrap { padding: 140px 0 110px; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; max-width: 980px; margin: 0 auto; align-items: start; }
+  .contact-info h1 { font-size: 34px; margin-bottom: 16px; }
+  .contact-info p { font-size: 15.5px; margin-bottom: 24px; }
+  .contact-info .info-row { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; font-size: 14.5px; color: var(--color-text-muted); }
+  .contact-info .info-row a { color: var(--color-text); font-weight: 600; }
+  .contact-form { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-md); }
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 6px; }
+  .form-group input, .form-group textarea, .form-group select {
+    width: 100%; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--color-border);
+    font-family: var(--font-sans); font-size: 14.5px; background: var(--color-bg); color: var(--color-text);
+  }
+  .form-group textarea { min-height: 120px; resize: vertical; }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: var(--color-accent); }
+  @media (max-width: 760px) {
+    .contact-wrap { padding: 120px 0 70px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+    .contact-form { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="nav-pill">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="FlipBase Logo" class="logo-mark" style="border-radius:9px; box-shadow:none;">
+        FlipBase
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-secondary">Zurück zur Startseite</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container contact-wrap">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow">Kontakt</span>
+      <h1>Lass uns reden</h1>
+      <p>Egal ob du eine Demo willst, Fragen zu FlipBase hast oder einfach mal reinschnuppern möchtest, schreib mir kurz, was du brauchst.</p>
+      <div class="info-row">
+        <span class="feature-icon-inline" style="width:20px;height:20px;"><svg width="18" height="18" viewBox="0 0 14 14"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 1.75h-11a1 1 0 0 0-1 1v8.5a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-8.5a1 1 0 0 0-1-1"/><path d="m.5 3l5.86 3.524c.18.106.406.163.64.163s.46-.057.64-.163L13.5 3"/></g></svg></span>
+        <a href="mailto:johanneskuchmetzki@gmail.com">johanneskuchmetzki@gmail.com</a>
+      </div>
+      <div class="info-row">
+        <span class="feature-icon-inline" style="width:20px;height:20px;"><svg width="18" height="18" viewBox="0 0 14 14"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M5.248 12.982a3.184 3.184 0 0 1-3.992-.44l-.449-.438a1.08 1.08 0 0 1 0-1.507L2.713 8.71a1.07 1.07 0 0 1 1.497 0a1.08 1.08 0 0 0 1.507 0L8.71 5.717a1.06 1.06 0 0 0 0-1.507a1.07 1.07 0 0 1 0-1.497L10.607.817a1.08 1.08 0 0 1 1.507 0l.439.45a3.184 3.184 0 0 1 .439 3.99a28.9 28.9 0 0 1-7.744 7.725"/></svg></span>
+        <a href="tel:+491734382485">+49 173 4382485</a>
+      </div>
+      <div class="info-row">
+        <span class="feature-icon-inline" style="width:20px;height:20px;"><svg width="18" height="18" viewBox="0 0 14 14"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M11.5 5c0 3-4.5 6.5-4.5 6.5S2.5 8 2.5 5C2.5 2.549 4.549.5 7 .5s4.5 2.049 4.5 4.5"/><path d="M7 6.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3m4.077 3.5H12l1.5 3.5H.5L2 10h.923"/></g></svg></span>
+        Berlin, Deutschland
+      </div>
+    </div>
+
+    <form class="contact-form" id="contact-form" action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">E-Mail</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="reason">Anliegen</label>
+        <select id="reason" name="reason">
+          <option>Demo anfragen</option>
+          <option>Allgemeine Frage</option>
+          <option>Sonstiges</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Nachricht</label>
+        <textarea id="message" name="message" required placeholder="Erzähl mir kurz, worauf du gerade verkaufst und was du dir von FlipBase erhoffst..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Nachricht senden</button>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 FlipBase, Brunnenstr. 28, 10119 Berlin. Alle Rechte vorbehalten.</span>
+      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const reason = document.getElementById('reason').value;
+    const message = document.getElementById('message').value;
+    const subject = encodeURIComponent('FlipBase Kontakt: ' + reason);
+    const body = encodeURIComponent(`Name: ${name}\nE-Mail: ${email}\nAnliegen: ${reason}\n\n${message}`);
+    window.location.href = `mailto:johanneskuchmetzki@gmail.com?subject=${subject}&body=${body}`;
+  });
+</script>
+<script src="script.js?v=5"></script>
+</body>
+</html>
