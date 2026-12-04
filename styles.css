@@ -1154,6 +1154,42 @@ p {
   opacity: 0.6;
 }
 
+/* Other projects cross-promo */
+.projects-section {
+  padding: 90px 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-card {
+  display: block;
+  padding-top: 20px;
+  border-top: 2px solid var(--color-accent);
+  color: inherit;
+}
+
+.project-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 14.5px;
+  margin-bottom: 14px;
+}
+
+.project-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-accent-dark);
+}
+
 /* About section */
 .about-section {
   padding: 100px 0;
@@ -1307,6 +1343,10 @@ p {
 @media (max-width: 600px) {
   .hero {
     padding: 72px 0 40px;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
   .dashboard-kpis {
     grid-template-columns: repeat(2, 1fr);
